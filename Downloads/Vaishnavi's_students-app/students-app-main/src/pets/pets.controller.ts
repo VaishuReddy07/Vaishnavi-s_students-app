@@ -18,6 +18,7 @@ export class PetsController {
     return this.petsService.findAll();
   }
 
+
   @Get('uppercase/:name')
   getName(
     @Param('name', UppercasePipe) name: string,

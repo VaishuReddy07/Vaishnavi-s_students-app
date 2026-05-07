@@ -27,7 +27,7 @@ import { PetsModule } from './pets/pets.module';
       password: process.env.DATABASE_PASSWORD,
       database: process.env.DATABASE_NAME,
       autoLoadEntities: true, // models will be loaded automatically
-      synchronize: false, // entities will be synced with db (not recommended in production)
+      synchronize: true, // entities will be synced with db
       poolSize: 10,
     }),
     StudentsModule,
